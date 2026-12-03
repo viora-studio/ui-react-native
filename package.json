@@ -1,7 +1,26 @@
 {
   "name": "@viora-studio/ui-react-native",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared React Native components and utilities for Viora Studio applications.",
+  "keywords": [
+    "viora",
+    "viora-studio",
+    "react-native",
+    "react-native-components",
+    "native",
+    "ui",
+    "design-system",
+    "uniwind",
+    "tailwindcss"
+  ],
+  "homepage": "https://github.com/viora-studio/ui-react-native#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/viora-studio/ui-react-native.git"
+  },
+  "bugs": {
+    "url": "https://github.com/viora-studio/ui-react-native/issues"
+  },
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
