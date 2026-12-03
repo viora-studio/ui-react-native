@@ -1,6 +1,6 @@
 {
   "name": "@viora-studio/ui-react-native",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared React Native components and utilities for Viora Studio applications.",
   "keywords": [
     "viora",
