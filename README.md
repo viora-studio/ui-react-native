@@ -1,5 +1,7 @@
 # Viora Studio UI for React Native
 
+[![npm version](https://img.shields.io/npm/v/@viora-studio/ui-react-native?logo=npm)](https://www.npmjs.com/package/@viora-studio/ui-react-native)
+
 Shared React Native components, utilities and Uniwind styles for Viora Studio applications.
 
 This package targets **React Native projects using Uniwind**. It is separate from [`@viora-studio/ui-react`](https://github.com/viora-studio/ui-react), which targets React on the web.
